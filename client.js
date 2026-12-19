@@ -20,7 +20,10 @@ window.__ModuleLoader__.load({
           "message.contextRecall": "Вспоминаю",
           "message.systemPrompt": "Читаю инструкции",
           "message.systemPromptUpdate": "Учёл инструкции",
-          "message.compaction": "Запомнил"
+          "message.compaction": "Запомнил",
+          "command.running": "Выполняю…",
+          "command.done": "Готово",
+          "row.running": "Выполняю"
         },
         "conversation": {
           "tool.activity.skills": "Вспоминаю",
@@ -71,7 +74,29 @@ window.__ModuleLoader__.load({
           "tool.title.signalTerminal": "Передаю сигнал",
           "tool.title.lsp": "Ищу",
           "tool.title.hoverSymbol": "Показываю",
-          "tool.title.findReferences": "Ищу"
+          "tool.title.findReferences": "Ищу",
+          "tool.title.readJob": "Читаю результаты",
+          "tool.title.listJobs": "Показываю задания",
+          "tool.title.killJob": "Останавливаю",
+          "detail.status.running": "В работе",
+          "detail.status.completed": "Готово",
+          "row.running": "В работе",
+          "bash.running": "В работе",
+          "terminal.running": "В работе",
+          "details.running": "В работе…"
+        },
+        "job": {
+          "status.running": "В работе",
+          "status.stopping": "Останавливается",
+          "status.completed": "Готово",
+          "status.killed": "Отменено",
+          "output.gap": "… ранний вывод потерян …",
+          "output.error": "живой поток вывода прерван: {error}",
+          "terminal.exitCode": "код выхода {code}",
+          "terminal.running": "В работе",
+          "terminal.done": "Готово",
+          "terminal.expand": "Показать ещё {n} строк",
+          "terminal.expandAria": "Показать ещё {n} скрытых строк вывода"
         },
         "skill": {
           "row.title": "Вспомнил",

@@ -1,6 +1,6 @@
 {
   "name": "dsh-human-captions",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Unofficial human-friendly Russian captions for DeepSeek Harness process rows.",
   "type": "module",
   "license": "MIT",

@@ -6,6 +6,8 @@
 
 Если вы ищете, как в DeepSeek Harness поменять «Подумайте» на «Думаю», убрать «Пшш» или просто сделать русские подписи интерфейса человечнее — это тот самый плагин. Он добавляет отдельный вариант русского языка и не требует редактировать файлы установленной программы.
 
+Пакет опубликован в npm: [`dsh-human-captions`](https://www.npmjs.com/package/dsh-human-captions). Исходники и история версий — в этом репозитории.
+
 > Неофициальный проект сообщества, не связан с DeepSeek. Плагин меняет только текст подписей интерфейса: рассуждения и ответы модели, ваши файлы и настройки не затрагиваются.
 
 ## Как это выглядит
@@ -29,20 +31,28 @@
 | Задать вопрос / Управлять задачами | **Уточняю / Планирую** |
 | Агент прерываний / Ожидание сообщений… | **Останавливаю / Жду** |
 | Создать товарища по команде | **Приглашаю** |
+| Чтение результатов задания | **Читаю результаты** |
+| Фоновое задание выполняется / бег | **В работе** |
+| Завершено / Бег в строке инструмента | **Готово / В работе** |
+| … ранее объемы производства упали … | **… ранний вывод потерян …** |
 
-Всего заменено **60 подписей в 56 строках** интерфейса. Полная карта «ключ → текст» лежит в [`captions.json`](captions.json).
+Всего заменено **83 подписи в пяти пространствах имён** (в таблице карты 79 строк: 56 исходных и 23 добавленных в версии 1.0.1 для фоновых заданий и их статусов). Полная карта «ключ → текст» лежит в [`captions.json`](captions.json).
 
 ## Установка
 
 Плагин проверен в **DeepSeek Harness Desktop 0.3.0-rc.4 на Windows 11**. Для установки не нужны Python, компилятор или сборка: готовый `client.js` уже лежит в репозитории.
 
-### Вариант 1. Скачать папкой
+### Вариант 1. Из npm
+
+Пакет доступен в реестре npm как **`dsh-human-captions`**. Установите его штатным менеджером плагинов DSH, указав имя пакета, либо используйте один из вариантов ниже.
+
+### Вариант 2. Скачать папкой
 
 1. Нажмите **Code → Download ZIP** на странице репозитория и распакуйте архив.
 2. В DeepSeek Harness откройте **Плагины → Добавить плагин** и укажите локальную папку `dsh-human-captions` (ту, где лежит `package.json`).
 3. Откройте **Настройки → Общие → Язык** и выберите **«Русский по-человечески»**.
 
-### Вариант 2. Через git
+### Вариант 3. Через git
 
 ```powershell
 git clone https://github.com/mapux-work/dsh-human-captions.git
@@ -78,6 +88,7 @@ DSH — расширяемое приложение: его интерфейс �
 
 - `chat` — размышления, контекст, системные пометки;
 - `conversation` — названия инструментов и сводные подписи действий;
+- `job` — статусы фоновых заданий, панель их вывода и служебные сообщения;
 - `skill` — загрузка навыков;
 - `trajectory` — заголовок размышлений в «Траектории».
 
@@ -100,12 +111,12 @@ DSH — расширяемое приложение: его интерфейс �
 
 - Проверено на DSH `0.3.0-rc.4` (Desktop, Windows 11). Клиентский API локализации в этой версии экспериментальный, поэтому будущие обновления DSH могут потребовать обновить ключи или способ регистрации.
 - Плагин русскоязычный и не переводит ответы модели.
-- Заменены короткие подписи строк и сводные названия действий; длинные сообщения об ошибках, подсказки и полные статусы остаются штатными.
+- Заменены короткие подписи строк, сводные названия действий и основные статусы фоновых заданий; длинные сообщения об ошибках, подсказки и полные статусы остаются штатными.
 - Некоторые уже нейтральные сводные подписи вроде «План», «Субагент», «Читать сеанс», «Сообщение» и редкое состояние остановленной загрузки навыка пока не входят в карту замен.
 
 ## Разработка
 
-Нужен только Node.js 18+; устанавливать зависимости не требуется.
+Нужен только Node.js 20+; устанавливать зависимости не требуется.
 
 ```powershell
 npm run build   # пересобрать client.js из captions.json
@@ -124,9 +135,9 @@ npm run check   # проверить манифест, словарь и сге�
 
 ## English
 
-**dsh-human-captions** is an unofficial, MIT-licensed community locale pack for DeepSeek Harness. It adds a Russian interface variant, «Русский по-человечески», that replaces technical and awkward process captions such as “Think”, “Pwsh” and “Context injection” with short, human, first-person wording. It is a static dictionary registered through DSH's client locale API and performs no network or file access.
+**dsh-human-captions** is an unofficial, MIT-licensed community locale pack for DeepSeek Harness. It adds a Russian interface variant, «Русский по-человечески», that replaces technical and awkward process captions such as “Think”, “Pwsh”, “Context injection” and background-job status “running” (mistranslated as “jogging”) with short, human wording. It is a static dictionary registered through DSH's client locale API and performs no network or file access.
 
-Tested with DSH Desktop 0.3.0-rc.4 on Windows 11. To install, add this repository folder through **Plugins → Add plugin**, then choose **«Русский по-человечески»** in **Settings → General → Language**.
+Tested with DSH Desktop 0.3.0-rc.4 on Windows 11. Install the `dsh-human-captions` package through DSH's plugin manager (or add this repository folder through **Plugins → Add plugin**), then choose **«Русский по-человечески»** in **Settings → General → Language**.
 
 ## Лицензия
 
