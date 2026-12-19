@@ -1,0 +1,77 @@
+{
+  "locale": {
+    "id": "ru-human",
+    "label": "Русский по-человечески",
+    "fallback": "ru"
+  },
+  "namespaces": {
+    "chat": {
+      "message.think": "Думаю",
+      "chat.deepDiving": "Обдумываю",
+      "chat.deepDivingFor": "Разбираюсь… {duration}",
+      "message.contextInjection": "Дополняю контекст",
+      "message.contextRecall": "Вспоминаю",
+      "message.systemPrompt": "Читаю инструкции",
+      "message.systemPromptUpdate": "Учёл инструкции",
+      "message.compaction": "Запомнил"
+    },
+    "conversation": {
+      "tool.activity.skills": "Вспоминаю",
+      "tool.title.read": "Читаю",
+      "tool.activity.read": "Читаю",
+      "tool.title.readImage": "Смотрю",
+      "tool.title.write": "Пишу",
+      "tool.title.edit": "Правлю",
+      "tool.title.applyPatch": "Правлю",
+      "tool.activity.edit": "Правлю",
+      "tool.title.grep": "Ищу",
+      "tool.activity.search": "Ищу",
+      "tool.title.glob": "Ищу",
+      "tool.title.search": "Ищу",
+      "tool.title.webSearch": "Ищу",
+      "tool.title.webFetch": "Загружаю",
+      "tool.activity.web": "Исследую",
+      "tool.title.officeRender": "Показываю",
+      "tool.activity.deliverables": "Показываю",
+      "tool.title.pwsh": "Командую",
+      "tool.title.bash": "Командую",
+      "tool.activity.commands": "Командую",
+      "tool.activity.computer": "Командую",
+      "tool.activity.browser": "Командую",
+      "tool.activity.questions": "Уточняю",
+      "ask.rowTitle": "Уточняю",
+      "tool.activity.tasks": "Планирую",
+      "tool.title.inspect": "Проверяю",
+      "tool.title.generic": "Вызываю",
+      "tool.title.inspectPlugins": "Показываю",
+      "tool.title.runCordis": "Запускаю",
+      "tool.title.stopCordis": "Останавливаю",
+      "tool.title.removeCordis": "Удаляю",
+      "tool.activity.plugins": "Управляю",
+      "tool.title.subagent": "Вызываю",
+      "tool.title.subagentFork": "Вызываю",
+      "tool.title.listAgents": "Показываю",
+      "tool.title.sendMessage": "Сообщаю",
+      "tool.title.interruptAgent": "Останавливаю",
+      "tool.title.waitAgent": "Жду",
+      "tool.title.spawnTeammate": "Приглашаю",
+      "tool.title.createTeamTask": "Создаю",
+      "tool.title.getTeamTask": "Смотрю",
+      "tool.title.updateTeamTask": "Меняю",
+      "tool.title.listTeamTasks": "Показываю",
+      "tool.title.workflow": "Запускаю",
+      "tool.activity.workflows": "Работаю",
+      "tool.title.signalTerminal": "Передаю сигнал",
+      "tool.title.lsp": "Ищу",
+      "tool.title.hoverSymbol": "Показываю",
+      "tool.title.findReferences": "Ищу"
+    },
+    "skill": {
+      "row.title": "Вспомнил",
+      "row.running": "Вспоминаю"
+    },
+    "trajectory": {
+      "column.think": "Думаю"
+    }
+  }
+}

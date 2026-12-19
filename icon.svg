@@ -1,0 +1,12 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="human-captions-bubble" x1="7" y1="7" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5DB7F5" />
+      <stop offset="1" stop-color="#2F6BE0" />
+    </linearGradient>
+  </defs>
+  <path d="M9.5 7.5H26.5C28.9853 7.5 31 9.51472 31 12V21C31 23.4853 28.9853 25.5 26.5 25.5H17.2L11.2 30.1V25.5H9.5C7.01472 25.5 5 23.4853 5 21V12C5 9.51472 7.01472 7.5 9.5 7.5Z" fill="url(#human-captions-bubble)" />
+  <circle cx="12" cy="16.5" r="1.8" fill="#FFFFFF" />
+  <circle cx="18" cy="16.5" r="1.8" fill="#FFFFFF" />
+  <circle cx="24" cy="16.5" r="1.8" fill="#FFFFFF" />
+</svg>

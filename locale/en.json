@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Human Russian captions",
+    "description": "Adds the language option “Русский по-человечески”: a Russian interface variant that replaces technical and awkward process captions with short first-person wording. Choose it in Settings → General → Language; enabling the plugin alone does not change the selected language. It changes only interface copy, not model behavior or reasoning. If the plugin is turned off while this variant is active, the interface falls back to the browser or default locale; choose Русский in the same menu to return to the usual Russian captions."
+  }
+}

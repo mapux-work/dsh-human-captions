@@ -1,0 +1,59 @@
+{
+  "name": "dsh-human-captions",
+  "version": "1.0.0",
+  "description": "Unofficial human-friendly Russian captions for DeepSeek Harness process rows.",
+  "type": "module",
+  "license": "MIT",
+  "author": "mapux-work",
+  "homepage": "https://github.com/mapux-work/dsh-human-captions#readme",
+  "bugs": {
+    "url": "https://github.com/mapux-work/dsh-human-captions/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mapux-work/dsh-human-captions.git"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "russian",
+    "localization",
+    "captions",
+    "ui"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "captions.json",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}
