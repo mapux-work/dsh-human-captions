@@ -5,6 +5,12 @@
   "type": "module",
   "license": "MIT",
   "author": "mapux-work",
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "homepage": "https://github.com/mapux-work/dsh-human-captions#readme",
   "bugs": {
     "url": "https://github.com/mapux-work/dsh-human-captions/issues"
@@ -42,7 +48,8 @@
   ],
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node scripts/check.mjs"
+    "check": "node scripts/check.mjs",
+    "prepublishOnly": "npm run check"
   },
   "dsh": {
     "bundle": {
